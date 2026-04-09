@@ -1,0 +1,97 @@
+.signup-header {
+  margin-bottom: 24px;
+}
+
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow: hidden; /* To allow scrolling inside inputs if necessary */
+}
+
+.form-inputs-scrollable {
+  flex: 1;
+  overflow-y: auto;
+  padding-bottom: 20px;
+  /* Scrollbar styles to match design */
+  scrollbar-width: none; /* Firefox */
+}
+.form-inputs-scrollable::-webkit-scrollbar {
+  display: none; /* Chrome */
+}
+
+.radio-group-container {
+  margin-bottom: 24px;
+  text-align: left;
+}
+
+.radio-group-label {
+  display: block;
+  font-size: 14px;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+}
+
+.radio-options {
+  display: flex;
+  gap: 20px;
+}
+
+.radio-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Custom Radio Button Styling */
+.radio-option input {
+  position: absolute;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.radio-custom {
+  position: relative;
+  height: 20px;
+  width: 20px;
+  background-color: transparent;
+  border-radius: 50%;
+  border: 1px solid var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.radio-option .radio-custom::after {
+  content: "";
+  position: absolute;
+  display: none;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+}
+
+.radio-option input:checked ~ .radio-custom {
+  border-color: var(--primary-color);
+}
+
+.radio-option input:checked ~ .radio-custom::after {
+  display: block;
+}
+
+.form-actions-bottom {
+  margin-top: auto;
+  padding-top: 16px;
+  background-color: var(--card-bg);
+}
+
+/* Setup custom disabled button looking specific to figma design */
+.btn-disabled-primary {
+  background-color: #CBCBCB !important;
+  color: white !important;
+  box-shadow: none !important;
+}

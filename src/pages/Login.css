@@ -1,0 +1,30 @@
+.login-header {
+  margin-bottom: 24px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-inputs {
+  flex: 1;
+}
+
+.form-error {
+  color: var(--error-color);
+  font-size: 14px;
+  margin-top: -10px;
+  margin-bottom: 20px;
+}
+
+/* Specific overwrite for Login active button to match UI */
+.btn-active {
+  background-color: var(--input-border-focus) !important; /* purple */
+  color: white !important;
+}
+
+.btn-active:hover {
+  background-color: var(--primary-hover) !important;
+}

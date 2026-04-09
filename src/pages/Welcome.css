@@ -1,0 +1,16 @@
+.welcome-container {
+  justify-content: flex-end;
+  padding-bottom: 40px;
+}
+
+.welcome-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: auto;
+}
